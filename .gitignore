@@ -1,0 +1,6 @@
+# Las ROMs, firmware y apps se descargan de su origen; no van en el repo.
+*.zip
+*.img
+*.apk
+*.tgz
+firmware-update/
